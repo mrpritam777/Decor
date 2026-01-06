@@ -1,0 +1,106 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+/* Top bar */
+.top-bar {
+  background: #6b4a3b;
+  color: #fff;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.nav-icons {
+  gap: 15px;
+}
+
+.nav-icon {
+  color: #333;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.nav-icon:hover {
+  color: #6b4a3b;
+}
+
+/* ----------------Banner---------- */
+.banner {
+  height: 80vh;
+  background: url("../image/HERO\ SECTION\ \(1\).png") center/cover no-repeat;
+}
+
+/* Category */
+/* .category-box {
+  background: #6b4a3b;
+  color: #fff;
+  padding: 30px 10px;
+  border-radius: 8px;
+  font-weight: 500;
+} */
+
+.category-card {
+  color: #fff;
+  padding: 30px 10px;
+  text-align: center;
+  height: 100%;
+}
+
+.category-card img {
+  width: 100%;
+  /* margin-bottom: 8px; */
+}
+
+.category-card p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Product */
+.product-card {
+  text-align: center;
+}
+
+.product-card img {
+  border-radius: 6px;
+}
+
+.product-card p {
+  color: #6b4a3b;
+  font-weight: 500;
+}
+
+
+/* Sale */
+.sale-box {
+  background: #6b4a3b;
+  color: #fff;
+  padding: 60px;
+}
+/* testimonial */
+.testimonial-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.rating img {
+  width: 16px;
+  margin: 0 2px;
+}
+
+.user-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+/* Footer */
+.footer {
+  background: #4b3024;
+  padding: 20px 0;
+}
